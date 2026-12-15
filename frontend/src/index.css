@@ -49,7 +49,10 @@
   --bg-color: #f8fafc;
   --sidebar-bg: #0f172a;
   --card-bg: #ffffff;
+  --bg-card: #ffffff;
+  --bg-hover: #f8fafc;
   --text-main: #1e293b;
+  --text-color: #1e293b;
   --text-muted: #64748b;
   --border-color: #e2e8f0;
   --accent-glow: 0 0 20px rgba(99, 102, 241, 0.15);
@@ -93,10 +96,14 @@ body {
 .dark-theme {
   --bg-color: #0f172a;
   --card-bg: #1e293b;
+  --bg-card: #1e293b;
+  --bg-hover: #334155;
   --text-main: #f1f5f9;
+  --text-color: #f1f5f9;
   --text-muted: #94a3b8;
   --border-color: #334155;
   --sidebar-bg: #020617;
+  color: var(--text-main);
 }
 
 /* Dashboard & Page Layouts */
@@ -116,7 +123,8 @@ body {
 }
 
 .stat-card {
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   padding: 1.5rem;
   border-radius: 16px;
   border: 1px solid var(--border-color);
@@ -136,7 +144,8 @@ body {
 .search-bar {
   width: 100%;
   padding: 0.75rem 1.25rem;
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   border: 1px solid var(--border-color);
   border-radius: 12px;
   margin-bottom: 2rem;
@@ -149,7 +158,8 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 1rem 1.5rem;
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   border-radius: 12px;
   border: 1px solid var(--border-color);
   margin-bottom: 0.75rem;
@@ -159,7 +169,7 @@ body {
 
 .note-row:hover {
   border-color: var(--primary-color);
-  background: #f8fafc;
+  background: var(--bg-hover);
 }
 
 /* App Layout Grid (Dynamic) */
@@ -288,7 +298,8 @@ body {
 
 /* Editor & Workspace (V3 Refinements) */
 .editor-workspace {
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   overflow-y: auto;
   padding: 3rem 4rem;
   display: flex;
@@ -306,11 +317,12 @@ body {
   outline: none;
   margin-bottom: 2rem;
   background: transparent;
+  color: var(--text-main);
 }
 
 /* Preview Area */
 .preview-panel {
-  background: #f1f5f9;
+  background: var(--bg-color);
   border-left: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
@@ -331,7 +343,8 @@ body {
 
 .preview-header {
   padding: 1rem;
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   border-bottom: 1px solid var(--border-color);
   display: flex;
   justify-content: space-between;
@@ -483,11 +496,16 @@ body {
 }
 
 .btn-secondary {
-  background: white;
+  background: var(--card-bg);
+  color: var(--text-main);
   border: 1px solid var(--border-color);
   padding: 0.6rem 1rem;
   border-radius: 10px;
   cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: var(--bg-hover);
 }
 
 /* Rich Editor */
@@ -497,6 +515,7 @@ body {
   padding: 0 !important;
   font-size: 1.1rem;
   line-height: 1.8;
+  color: var(--text-main);
 }
 
 @keyframes fadeIn {
@@ -917,7 +936,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Inter', -apple-system, sans-serif !important;
   font-size: 1rem !important;
   line-height: 1.6 !important;
-  color: var(--text-main) !important;
+  color: #1e293b !important;
   background-image: none !important;
   background-color: white !important;
   padding: 20mm 20mm 20mm 20mm !important;
@@ -932,7 +951,7 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: space-between;
   align-items: baseline;
   margin-bottom: 0.75rem;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid #e2e8f0;
   padding-bottom: 0.5rem;
 }
 
@@ -940,7 +959,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Inter', sans-serif !important;
   font-size: 1.5rem !important;
   font-weight: 700 !important;
-  color: var(--text-main) !important;
+  color: #1e293b !important;
   line-height: 1.3 !important;
   margin: 0 !important;
 }
@@ -956,7 +975,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Inter', sans-serif !important;
   font-size: 2.2rem !important;
   font-weight: 800 !important;
-  color: var(--text-main) !important;
+  color: #1e293b !important;
   text-align: center !important;
   margin-bottom: 1rem !important;
 }

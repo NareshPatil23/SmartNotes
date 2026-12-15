@@ -3188,7 +3188,8 @@ export default function Workspace({
               padding: '1.25rem',
               borderRadius: '16px',
               border: '1px solid var(--border-color)',
-              background: 'white',
+              background: 'var(--card-bg)',
+              color: 'var(--text-main)',
               fontSize: '1rem',
               fontFamily: 'inherit',
               outline: 'none',
@@ -3422,7 +3423,8 @@ export default function Workspace({
               padding: '1.25rem',
               borderRadius: '16px',
               border: '1px solid var(--border-color)',
-              background: 'white',
+              background: 'var(--card-bg)',
+              color: 'var(--text-main)',
               fontSize: '1rem',
               fontFamily: 'inherit',
               outline: 'none',
@@ -3500,7 +3502,7 @@ export default function Workspace({
         </div>
 
         <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: '1.5rem'}}>
-          <div style={{background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem', flex: 1, overflowY: 'auto'}}>
+          <div style={{background: 'var(--card-bg)', color: 'var(--text-main)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem', flex: 1, overflowY: 'auto'}}>
             <div style={{fontWeight: 700, fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.75rem', textTransform: 'uppercase'}}>AI Summary Result</div>
             {summarizeOutput ? (
               <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(summarizeOutput) }} style={{fontSize: '0.95rem', lineHeight: '1.6'}} />
@@ -4115,7 +4117,8 @@ export default function Workspace({
             key={tmpl.id} 
             onClick={() => applyTemplate(tmpl)}
             style={{
-              background: 'white',
+              background: 'var(--card-bg)',
+              color: 'var(--text-main)',
               border: '1px solid var(--border-color)',
               borderRadius: '16px',
               padding: '1.5rem',
@@ -4271,7 +4274,7 @@ export default function Workspace({
                   height: '100%',
                   backfaceVisibility: 'hidden',
                   transform: 'rotateY(180deg)',
-                  background: 'white',
+                  background: 'var(--card-bg)',
                   color: 'var(--text-main)',
                   borderRadius: '24px',
                   padding: '2rem',
@@ -4364,26 +4367,26 @@ export default function Workspace({
         gap: '1.5rem',
         marginBottom: '3rem'
       }}>
-        <div style={{background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
+        <div style={{background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
           <div style={{fontSize: '1.75rem', fontWeight: 800, color: 'var(--primary-color)'}}>128 min</div>
           <div style={{fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, marginTop: '0.25rem'}}>Total Revision Time</div>
         </div>
-        <div style={{background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
+        <div style={{background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
           <div style={{fontSize: '1.75rem', fontWeight: 800, color: '#10b981'}}>{flashcardScore.correct > 0 ? Math.round((flashcardScore.correct / (flashcardScore.correct + flashcardScore.wrong)) * 100) : 87}%</div>
           <div style={{fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, marginTop: '0.25rem'}}>Flashcard Mastery</div>
         </div>
-        <div style={{background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
+        <div style={{background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
           <div style={{fontSize: '1.75rem', fontWeight: 800, color: 'var(--secondary-color)'}}>{drafts.filter(d => d.status === 'completed' && !d.isDeleted).length} Completed</div>
           <div style={{fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, marginTop: '0.25rem'}}>Final Study Notes</div>
         </div>
-        <div style={{background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
+        <div style={{background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}} className="stat-card">
           <div style={{fontSize: '1.75rem', fontWeight: 800, color: '#f59e0b'}}>94%</div>
           <div style={{fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, marginTop: '0.25rem'}}>AI Restructure Yield</div>
         </div>
       </div>
 
       <div style={{display: 'flex', gap: '2rem', flexWrap: 'wrap', alignItems: 'stretch'}}>
-        <div style={{flex: '1 1 350px', background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}}>
+        <div style={{flex: '1 1 350px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem'}}>
           <h3 style={{fontSize: '1.1rem', fontWeight: 700, marginBottom: '1.5rem'}}>Volume by Academic Subjects</h3>
           <div style={{display: 'flex', flexDirection: 'column', gap: '1rem'}}>
             {[
@@ -4405,7 +4408,7 @@ export default function Workspace({
           </div>
         </div>
 
-        <div style={{flex: '1 1 350px', background: 'white', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem', display: 'flex', flexDirection: 'column'}}>
+        <div style={{flex: '1 1 350px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: '16px', padding: '1.5rem', display: 'flex', flexDirection: 'column'}}>
           <h3 style={{fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem'}}>Revision Streak Grid</h3>
           <div style={{display: 'grid', gridTemplateColumns: 'repeat(15, 1fr)', gap: '6px', flex: 1, alignContent: 'center'}}>
             {Array.from({ length: 75 }).map((_, idx) => {
@@ -4460,7 +4463,7 @@ export default function Workspace({
                   key={draft.id} 
                   onClick={() => loadDraft(draft)}
                   style={{
-                    background: 'white',
+                    background: 'var(--card-bg)',
                     border: '1px solid var(--border-color)',
                     borderRadius: '16px',
                     padding: '1.5rem',
@@ -4505,7 +4508,7 @@ export default function Workspace({
             })}
           </div>
         ) : (
-          <div style={{color: 'var(--text-muted)', padding: '4rem', textAlign: 'center', border: '1px dashed var(--border-color)', borderRadius: '16px', background: '#fafafa'}}>
+          <div style={{color: 'var(--text-muted)', padding: '4rem', textAlign: 'center', border: '1px dashed var(--border-color)', borderRadius: '16px', background: 'var(--bg-color)'}}>
             <div style={{fontSize: '2rem', marginBottom: '0.5rem'}}>☆</div>
             <h3>No starred notes yet</h3>
             <p style={{fontSize: '0.8rem', color: 'var(--text-muted)'}}>Star notes inside the library or creator views to highlight them here!</p>
@@ -4550,7 +4553,7 @@ export default function Workspace({
                   justifyContent: 'space-between',
                   alignItems: 'center',
                   padding: '1rem 1.5rem',
-                  background: 'white',
+                  background: 'var(--card-bg)',
                   borderRadius: '12px',
                   border: '1px solid var(--border-color)'
                 }}
@@ -4579,7 +4582,7 @@ export default function Workspace({
             ))}
           </div>
         ) : (
-          <div style={{color: 'var(--text-muted)', padding: '4rem', textAlign: 'center', border: '1px dashed var(--border-color)', borderRadius: '16px', background: '#fafafa'}}>
+          <div style={{color: 'var(--text-muted)', padding: '4rem', textAlign: 'center', border: '1px dashed var(--border-color)', borderRadius: '16px', background: 'var(--bg-color)'}}>
             <div style={{fontSize: '2rem', marginBottom: '0.5rem'}}>🗑</div>
             <h3>Your trash is empty</h3>
             <p style={{fontSize: '0.8rem', color: 'var(--text-muted)'}}>Deleted drafts are stored here before permanent deletion.</p>
@@ -4594,7 +4597,7 @@ export default function Workspace({
       case 'dashboard': return renderDashboard();
       case 'library': return renderLibrary();
         case 'create': return (
-        <main className="editor-workspace" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', padding: '0', background: 'white', overflow: 'hidden', width: '100%', height: '100%' }}>
+        <main className="editor-workspace" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', padding: '0', background: 'var(--card-bg)', overflow: 'hidden', width: '100%', height: '100%' }}>
           {/* Question Outline Sidebar */}
           <aside className={`question-outline-sidebar ${isOutlineCollapsed ? 'collapsed' : ''}`}>
             <div className="question-outline-header">
@@ -4677,12 +4680,12 @@ export default function Workspace({
                  <button 
                    className={`btn-secondary ${inputMethod === 'manual' ? 'active' : ''}`}
                    onClick={() => setInputMethod('manual')}
-                   style={{background: inputMethod === 'manual' ? 'var(--primary-color)' : 'white', color: inputMethod === 'manual' ? 'white' : 'var(--text-color)', border: inputMethod === 'manual' ? 'none' : '1px solid var(--border-color)'}}
+                   style={{background: inputMethod === 'manual' ? 'var(--primary-color)' : 'var(--card-bg)', color: inputMethod === 'manual' ? 'white' : 'var(--text-main)', border: inputMethod === 'manual' ? 'none' : '1px solid var(--border-color)'}}
                  >✍ Manual Input</button>
                  <button 
                    className={`btn-secondary ${inputMethod === 'upload' ? 'active' : ''}`}
                    onClick={() => setInputMethod('upload')}
-                   style={{background: inputMethod === 'upload' ? 'var(--primary-color)' : 'white', color: inputMethod === 'upload' ? 'white' : 'var(--text-color)', border: inputMethod === 'upload' ? 'none' : '1px solid var(--border-color)'}}
+                   style={{background: inputMethod === 'upload' ? 'var(--primary-color)' : 'var(--card-bg)', color: inputMethod === 'upload' ? 'white' : 'var(--text-main)', border: inputMethod === 'upload' ? 'none' : '1px solid var(--border-color)'}}
                  >📄 Upload Q&A Sheet</button>
                  <button 
                    className="btn-secondary"
@@ -4692,22 +4695,22 @@ export default function Workspace({
                      setImportUrl('');
                      setShowImportModal(true);
                    }}
-                   style={{background: 'white', color: 'var(--text-color)', border: '1px solid var(--border-color)'}}
+                   style={{background: 'var(--card-bg)', color: 'var(--text-main)', border: '1px solid var(--border-color)'}}
                  >🔗 Import via Link</button>
               </div>
 
               {inputMethod === 'upload' ? (
                 <div className="active-question-card" style={{
-                  background: '#f8fafc',
-                  border: '2px dashed #cbd5e1',
+                  background: 'var(--bg-color)',
+                  border: '2px dashed var(--border-color)',
                   borderRadius: '12px',
                   padding: '3rem 1.5rem',
                   marginBottom: '2rem',
                   textAlign: 'center'
                 }}>
                   <div style={{fontSize: '3rem', marginBottom: '1rem'}}>📄</div>
-                  <h3 style={{marginBottom: '0.5rem', color: '#0f172a'}}>Upload Q&A Sheet</h3>
-                  <p style={{color: '#64748b', marginBottom: '2rem', fontSize: '0.9rem'}}>
+                  <h3 style={{marginBottom: '0.5rem', color: 'var(--text-main)'}}>Upload Q&A Sheet</h3>
+                  <p style={{color: 'var(--text-muted)', marginBottom: '2rem', fontSize: '0.9rem'}}>
                     Upload a PDF, Image, Word Document, or Text File. AI will extract all questions and answers, perfectly formatting and highlighting them for you.
                   </p>
                   
@@ -4731,8 +4734,8 @@ export default function Workspace({
               ) : (
                 <>
                   <div className="active-question-card" style={{
-                    background: '#f8fafc',
-                    border: '1px solid #e2e8f0',
+                    background: 'var(--bg-color)',
+                    border: '1px solid var(--border-color)',
                     borderRadius: '12px',
                     padding: '1.5rem',
                     marginBottom: '2rem'
@@ -4740,40 +4743,40 @@ export default function Workspace({
                     <div className="editor-meta" style={{display: 'flex', gap: '1rem', marginBottom: '1rem', alignItems: 'center', flexWrap: 'wrap'}}>
                        <div style={{display: 'flex', alignItems: 'center', gap: '0.5rem'}}>
                          <input type="checkbox" checked={autoNumbering} onChange={(e) => setAutoNumbering(e.target.checked)} id="auto-num" />
-                         <label htmlFor="auto-num" style={{fontSize: '0.85rem', color: '#64748b', cursor: 'pointer', fontWeight: 600}}>Auto Numbering</label>
+                         <label htmlFor="auto-num" style={{fontSize: '0.85rem', color: 'var(--text-muted)', cursor: 'pointer', fontWeight: 600}}>Auto Numbering</label>
                        </div>
                        {autoNumbering && (
-                         <div style={{display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'white', padding: '6px 12px', borderRadius: 8, border: '1px solid #cbd5e1'}}>
-                           <span style={{fontSize: '0.75rem', fontWeight: 'bold', color: '#64748b'}}>Q#</span>
+                         <div style={{display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'var(--card-bg)', padding: '6px 12px', borderRadius: 8, border: '1px solid var(--border-color)'}}>
+                           <span style={{fontSize: '0.75rem', fontWeight: 'bold', color: 'var(--text-muted)'}}>Q#</span>
                            <input 
                              type="number" 
                              aria-label="Question Number"
                              value={autoNumbering ? activeQuestionIdx + 1 : questionNumber} 
                              disabled={autoNumbering}
-                             style={{width: '40px', border: 'none', background: 'transparent', fontSize: '0.9rem', fontWeight: 'bold', outline: 'none', color: '#0f172a'}}
+                             style={{width: '40px', border: 'none', background: 'transparent', fontSize: '0.9rem', fontWeight: 'bold', outline: 'none', color: 'var(--text-main)'}}
                            />
                          </div>
                        )}
                        <div style={{display: 'flex', alignItems: 'center', gap: '1rem'}}>
-                         <div style={{display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'white', padding: '6px 12px', borderRadius: 8, border: '1px solid #cbd5e1'}}>
-                           <span style={{fontSize: '0.75rem', fontWeight: 'bold', color: '#64748b'}}>MARKS</span>
+                         <div style={{display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'var(--card-bg)', padding: '6px 12px', borderRadius: 8, border: '1px solid var(--border-color)'}}>
+                           <span style={{fontSize: '0.75rem', fontWeight: 'bold', color: 'var(--text-muted)'}}>MARKS</span>
                            <input 
                              type="number" 
                              aria-label="Question Marks"
                              value={marksText} 
                              onChange={(e) => setMarksText(e.target.value)}
-                             style={{width: '40px', border: 'none', background: 'transparent', fontSize: '0.9rem', fontWeight: 'bold', outline: 'none', color: '#0f172a'}}
+                             style={{width: '40px', border: 'none', background: 'transparent', fontSize: '0.9rem', fontWeight: 'bold', outline: 'none', color: 'var(--text-main)'}}
                            />
                          </div>
                        </div>
                     </div>
 
-                    <div className="editor-block" style={{background: 'white', padding: '1rem', borderRadius: '8px', border: isDuplicate ? '1px solid #ef4444' : '1px solid #e2e8f0', boxShadow: isDuplicate ? '0 0 0 2px rgba(239, 68, 68, 0.15)' : 'none', transition: 'all 0.2s ease'}}>
+                    <div className="editor-block" style={{background: 'var(--card-bg)', padding: '1rem', borderRadius: '8px', border: isDuplicate ? '1px solid #ef4444' : '1px solid var(--border-color)', boxShadow: isDuplicate ? '0 0 0 2px rgba(239, 68, 68, 0.15)' : 'none', transition: 'all 0.2s ease'}}>
                       <textarea 
                         aria-label="Question Content"
                         style={{
                           width: '100%', border: 'none', fontSize: '1.25rem', fontWeight: '600', 
-                          outline: 'none', resize: 'none', color: '#0f172a', overflow: 'hidden'
+                          outline: 'none', resize: 'none', background: 'transparent', color: 'var(--text-main)', overflow: 'hidden'
                         }}
                         value={questionText}
                         onChange={(e) => {
@@ -4842,14 +4845,14 @@ export default function Workspace({
                 <button 
                   className="floating-preview-toggle" 
                   onClick={() => setShowPreview(true)}
-                  style={{position: 'absolute', top: '1rem', right: '2rem', background: 'white', border: '1px solid var(--border-color)', borderRadius: 10, padding: '8px 12px', boxShadow: 'var(--shadow-md)', cursor: 'pointer', zIndex: 10, display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)'}}
+                  style={{position: 'absolute', top: '1rem', right: '2rem', background: 'var(--card-bg)', border: '1px solid var(--border-color)', borderRadius: 10, padding: '8px 12px', boxShadow: 'var(--shadow-md)', cursor: 'pointer', zIndex: 10, display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-muted)'}}
                 >
                   (View) Show Preview
                 </button>
               )}
               
-              <div className="floating-assistant-hint" style={{marginTop: '2rem', padding: '1rem', border: '1px dashed #e2e8f0', borderRadius: 12, textAlign: 'center', color: '#94a3b8', fontSize: '0.9rem'}}>
-                Type <span style={{background: '#f1f5f9', padding: '2px 6px', borderRadius: 4, color: '#6366f1'}}> / </span> for commands or use the outline on the left to navigate questions.
+              <div className="floating-assistant-hint" style={{marginTop: '2rem', padding: '1rem', border: '1px dashed var(--border-color)', borderRadius: 12, textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.9rem'}}>
+                Type <span style={{background: 'var(--bg-color)', padding: '2px 6px', borderRadius: 4, color: 'var(--primary-color)'}}> / </span> for commands or use the outline on the left to navigate questions.
               </div>
             </div>
           </div>
@@ -5056,7 +5059,7 @@ export default function Workspace({
       {/* Main Content Area */}
       <div style={{display: 'flex', gridColumn: '1 / -1', height: 'calc(100vh - 64px)'}}>
         {renderSidebar()}
-        <div style={{flex: 1, overflowY: 'auto', background: activeTab === 'create' ? 'white' : '#f8fafc'}}>
+        <div style={{flex: 1, overflowY: 'auto', background: activeTab === 'create' ? 'var(--card-bg)' : 'var(--bg-color)'}}>
           {renderContent()}
         </div>
 
@@ -5065,7 +5068,7 @@ export default function Workspace({
           <section className={`preview-panel ${isPreviewFullscreen ? 'fullscreen' : ''}`} style={{width: isPreviewFullscreen ? '100%' : 550}}>
             <div className="preview-header" style={{flexWrap: 'wrap', gap: '0.5rem'}}>
               <div className="preview-info" style={{display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap'}}>
-                <button onClick={() => setShowThumbnails(!showThumbnails)} className="btn-secondary" style={{padding: '4px 8px', fontSize: 11, cursor: 'pointer', background: showThumbnails ? 'rgba(99, 102, 241, 0.08)' : 'white'}} title="Toggle Thumbnails">
+                <button onClick={() => setShowThumbnails(!showThumbnails)} className="btn-secondary" style={{padding: '4px 8px', fontSize: 11, cursor: 'pointer', background: showThumbnails ? 'rgba(99, 102, 241, 0.15)' : 'var(--card-bg)'}} title="Toggle Thumbnails">
                   {showThumbnails ? '📖 Hide Thumbs' : '📖 Show Thumbs'}
                 </button>
                 <div style={{width: '1px', height: '16px', background: 'var(--border-color)', margin: '0 4px'}}></div>
@@ -5144,8 +5147,8 @@ export default function Workspace({
                     padding: '4px 8px', 
                     fontSize: 11, 
                     cursor: 'pointer',
-                    background: isExporting ? '#fee2e2' : 'white',
-                    color: isExporting ? '#ef4444' : 'var(--text-color)',
+                    background: isExporting ? '#fee2e2' : 'var(--card-bg)',
+                    color: isExporting ? '#ef4444' : 'var(--text-main)',
                     borderColor: isExporting ? '#fecaca' : 'var(--border-color)',
                     transition: 'all 0.2s ease'
                   }}
@@ -5215,7 +5218,7 @@ export default function Workspace({
                   
                   setActivePreviewPage(closestIdx);
                 }}
-                style={{ flex: 1, overflowY: 'auto', padding: '2rem 0', display: 'flex', flexDirection: 'column', alignItems: 'center', background: '#f1f5f9' }}
+                style={{ flex: 1, overflowY: 'auto', padding: '2rem 0', display: 'flex', flexDirection: 'column', alignItems: 'center', background: 'var(--bg-color)' }}
               >
                 <div className={`pdf-mock-page ${isHandwrittenMode ? 'handwritten-mode-active' : ''}`} style={{ transform: `scale(${previewZoom / 100})`, transformOrigin: 'top center', transition: 'transform 0.2s ease-out', marginBottom: `${Math.max(0, (previewZoom - 50) * 10)}px`, width: 'auto' }}>
                    <div className={`notebook-page ${isHandwrittenMode ? 'paper-ruled' : ''}`} style={{ background: 'white' }}>
@@ -5336,18 +5339,18 @@ export default function Workspace({
 
         {/* AI Assistant Chat Panel */}
         {isAssistantOpen && (
-          <aside className="ai-assistant-panel" style={{width: 350, borderLeft: '1px solid var(--border-color)', background: 'white', display: 'flex', flexDirection: 'column'}}>
-            <div style={{padding: '1rem', borderBottom: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between'}}>
+          <aside className="ai-assistant-panel" style={{width: 350, borderLeft: '1px solid var(--border-color)', background: 'var(--card-bg)', display: 'flex', flexDirection: 'column'}}>
+            <div style={{padding: '1rem', borderBottom: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', color: 'var(--text-main)'}}>
                <div style={{fontWeight: 'bold'}}>AI Study Assistant</div>
-               <button onClick={() => setIsAssistantOpen(false)} style={{background: 'transparent', border: 'none', cursor: 'pointer'}}>X</button>
+               <button onClick={() => setIsAssistantOpen(false)} style={{background: 'transparent', border: 'none', cursor: 'pointer', color: 'var(--text-main)'}}>X</button>
             </div>
-            <div style={{flex: 1, padding: '1rem', overflowY: 'auto', background: '#f8fafc'}}>
-               <div style={{background: 'white', padding: '0.75rem', borderRadius: 12, marginBottom: '1rem', border: '1px solid var(--border-color)', fontSize: '0.9rem'}}>
+            <div style={{flex: 1, padding: '1rem', overflowY: 'auto', background: 'var(--bg-color)'}}>
+               <div style={{background: 'var(--card-bg)', color: 'var(--text-main)', padding: '0.75rem', borderRadius: 12, marginBottom: '1rem', border: '1px solid var(--border-color)', fontSize: '0.9rem'}}>
                   Hello! How can I help you with your notes today?
                </div>
             </div>
             <div style={{padding: '1rem', borderTop: '1px solid var(--border-color)'}}>
-               <input placeholder="Ask AI to simplify, summarize..." style={{width: '100%', padding: '0.75rem', borderRadius: 8, border: '1px solid var(--border-color)', outline: 'none'}} />
+               <input placeholder="Ask AI to simplify, summarize..." style={{width: '100%', padding: '0.75rem', borderRadius: 8, border: '1px solid var(--border-color)', background: 'var(--bg-color)', color: 'var(--text-main)', outline: 'none'}} />
             </div>
           </aside>
         )}

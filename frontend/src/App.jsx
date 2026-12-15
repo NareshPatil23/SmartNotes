@@ -16,6 +16,10 @@ export default function App() {
   const [userUsage, setUserUsage] = useState(null)
   const [isDarkMode, setIsDarkMode] = useState(false)
 
+  useEffect(() => {
+    document.body.classList.toggle('dark-theme', isDarkMode);
+  }, [isDarkMode]);
+
   // Fetch session on initial load if token exists
   useEffect(() => {
     if (!hasExistingToken) {

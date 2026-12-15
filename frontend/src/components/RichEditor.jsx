@@ -416,7 +416,8 @@ const RichEditor = forwardRef(({ initialValue, onChange, className }, ref) => {
             position: 'absolute',
             top: `${slashMenu.y - (editorRef.current?.getBoundingClientRect().top || 0) + 10}px`, 
             left: `${slashMenu.x - (editorRef.current?.getBoundingClientRect().left || 0)}px`,
-            background: 'white',
+            background: 'var(--card-bg, white)',
+            color: 'var(--text-main, #1e293b)',
             border: '1px solid #e2e8f0',
             borderRadius: 12,
             boxShadow: '0 10px 15px -3px rgba(0,0,0,0.1)',
@@ -437,13 +438,13 @@ const RichEditor = forwardRef(({ initialValue, onChange, className }, ref) => {
                 gap: 12,
                 padding: '8px 12px',
                 border: 'none',
-                background: idx === slashMenu.selectedIndex ? '#f1f5f9' : 'transparent',
+                background: idx === slashMenu.selectedIndex ? 'var(--bg-hover, #f1f5f9)' : 'transparent',
                 cursor: 'pointer',
                 textAlign: 'left'
               }}
             >
-              <div style={{width: 24, height: 24, display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#fff', borderRadius: 4, border: '1px solid #e2e8f0'}}>{cmd.icon}</div>
-              <span style={{fontSize: 14, color: '#1e293b'}}>{cmd.label}</span>
+              <div style={{width: 24, height: 24, display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--bg-color, #fff)', color: 'var(--text-main, #1e293b)', borderRadius: 4, border: '1px solid var(--border-color, #e2e8f0)'}}>{cmd.icon}</div>
+              <span style={{fontSize: 14, color: 'var(--text-main, #1e293b)'}}>{cmd.label}</span>
             </button>
           ))}
         </div>
